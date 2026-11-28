@@ -8,7 +8,7 @@ draft: false
 tags:
   - js30
   - notes
-description: About js30 Flex Panel Gallery exercises.
+description: 關於 js30 Flex Panel Gallery 練習。
 ---
 
 ## Notes

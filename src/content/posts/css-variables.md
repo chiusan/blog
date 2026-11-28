@@ -8,7 +8,7 @@ draft: false
 tags:
   - js30
   - notes
-description: About js30 CSS Variables exercises.
+description: 關於 js30 CSS Variables 練習。
 ---
 
 ## Notes

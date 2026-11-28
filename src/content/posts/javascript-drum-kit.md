@@ -8,7 +8,7 @@ draft: false
 tags:
   - js30
   - notes
-description: About js30 JavaScript Drum Kit exercises.
+description: 關於 js30 JavaScript Drum Kit 練習。
 ---
 
 ## Notes
